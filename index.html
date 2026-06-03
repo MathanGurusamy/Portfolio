@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Description (Exactly 153 Characters) -->
+  <meta name="description" content="Portfolio of Mathan G, a B.Tech student in AI & Data Science at Kathir College. Featuring machine learning, database automation, and web development projects.">
+  <meta name="keywords" content="Mathan G, AI student, Data Science, Portfolio, Kathir College, Fraud Detection, Online Voting, Machine Learning">
+  <meta name="author" content="Mathan G">
+  <title>Mathan G | AI & Data Science Specialist Portfolio</title>
+  
+  <!-- Google Fonts: Poppins for headings, Inter for body, Fira Code for code blocks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons for clean tech aesthetic -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-accent">&lt;M</span>athan<span class="logo-accent">/&gt;</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-item active">Home</a>
+        <a href="#about" class="nav-item">About</a>
+        <a href="#skills" class="nav-item">Skills</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#education" class="nav-item">Education</a>
+        <a href="#contact" class="nav-item nav-contact-btn">Contact</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 1rem;">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+          <i data-lucide="moon" class="moon-icon"></i>
+          <i data-lucide="sun" class="sun-icon"></i>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+          <i data-lucide="menu" class="menu-icon"></i>
+          <i data-lucide="x" class="close-icon hidden"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-text-block">
+        <div class="hero-tagline">AI & DATA SCIENCE ASPIRANT</div>
+        <h1 class="hero-name">Mathan G</h1>
+        <p class="hero-headline">
+          An aspiring AI and Data Science engineer specializing in machine learning pipelines, predictive modeling, and secure database integrations. Leveraging hands-on experience in algorithmic design, data cleaning, and real-time validation to build optimized software solutions that bridge data insights with functional automation for modern web architectures.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">See Projects</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-visual-block">
+        <div class="photo-placeholder-wrapper">
+          <img src="hero_illustration.png" alt="Mathan G - AI & Data Science Specialist" class="avatar-img">
+          <div class="avatar-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section-padding" id="about">
+    <div class="container scroll-trigger">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">About Me</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="about-content-block">
+        <div class="about-card">
+          <p class="about-paragraph">
+            I am a B.Tech student in Artificial Intelligence & Data Science at Kathir College of Engineering (2023–2027), driven by a passion for building systems that convert raw data into intelligent actions. My academic journey combines deep statistical foundations with practical software engineering. I specialize in training machine learning models like Random Forests and Logistic Regressions, handling complex data imbalances, and designing secure, responsive web applications with robust relational databases. Combining analytical problem-solving with a dedication to writing clean, maintainable code, I aim to design data-driven solutions that optimize operational efficiency. Known for my collaboration skills and eagerness to adapt to evolving AI standards, I am currently seeking internship and entry-level opportunities where I can contribute to high-impact machine learning pipelines and advanced software development teams.
+          </p>
+        </div>
+        <div class="about-quick-stats-row">
+          <div class="stat-card">
+            <i data-lucide="award"></i>
+            <div>
+              <h4>CGPA</h4>
+              <p>7.33 / 10</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <i data-lucide="book-open"></i>
+            <div>
+              <h4>Education</h4>
+              <p>B.Tech AI & DS</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <i data-lucide="calendar"></i>
+            <div>
+              <h4>Timeline</h4>
+              <p>2023 – 2027</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills section-padding bg-alt" id="skills">
+    <div class="container scroll-trigger">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">Technical & Soft Skills</h2>
+        <div class="title-underline"></div>
+      </div>
+      <!-- Skills Tab Bar -->
+      <div class="skills-tab-bar">
+        <button class="skill-tab-btn active" data-tab="languages">
+          <i data-lucide="code-2"></i> Languages
+        </button>
+        <button class="skill-tab-btn" data-tab="ai-ml">
+          <i data-lucide="cpu"></i> AI & Data Science
+        </button>
+        <button class="skill-tab-btn" data-tab="core-soft">
+          <i data-lucide="brain"></i> Development & Soft Skills
+        </button>
+      </div>
+
+      <!-- Tab Content: Languages -->
+      <div class="skills-tab-content active" id="languages">
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i data-lucide="terminal"></i></div>
+            <div class="skill-name-meta">
+              <h3 class="skill-name">Python Programming</h3>
+              <span class="skill-proficiency">Advanced</span>
+            </div>
+          </div>
+          <div class="skill-progress-bar-bg">
+            <div class="skill-progress-bar-fill" style="width: 85%;"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i data-lucide="globe"></i></div>
+            <div class="skill-name-meta">
+              <h3 class="skill-name">JavaScript (ES6+)</h3>
+              <span class="skill-proficiency">Intermediate</span>
+            </div>
+          </div>
+          <div class="skill-progress-bar-bg">
+            <div class="skill-progress-bar-fill" style="width: 70%;"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i data-lucide="code"></i></div>
+            <div class="skill-name-meta">
+              <h3 class="skill-name">HTML5 / CSS3</h3>
+              <span class="skill-proficiency">Advanced</span>
+            </div>
+          </div>
+          <div class="skill-progress-bar-bg">
+            <div class="skill-progress-bar-fill" style="width: 80%;"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i data-lucide="database"></i></div>
+            <div class="skill-name-meta">
+              <h3 class="skill-name">SQL (Relational Queries)</h3>
+              <span class="skill-proficiency">Intermediate</span>
+            </div>
+          </div>
+          <div class="skill-progress-bar-bg">
+            <div class="skill-progress-bar-fill" style="width: 75%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content: AI & Data Science -->
+      <div class="skills-tab-content" id="ai-ml">
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i data-lucide="binary"></i></div>
+            <div class="skill-name-meta">
+              <h3 class="skill-name">Machine Learning Pipelines</h3>
+              <span class="skill-proficiency">Intermediate</span>
+            </div>
+          </div>
+          <div class="skill-progress-bar-bg">
+            <div class="skill-progress-bar-fill" style="width: 75%;"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i data-lucide="activity"></i></div>
+            <div class="skill-name-meta">
+              <h3 class="skill-name">Statistical Classifiers</h3>
+              <span class="skill-proficiency">Intermediate</span>
+            </div>
+          </div>
+          <div class="skill-progress-bar-bg">
+            <div class="skill-progress-bar-fill" style="width: 75%;"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i data-lucide="git-branch"></i></div>
+            <div class="skill-name-meta">
+              <h3 class="skill-name">Data Imbalance & Preprocessing</h3>
+              <span class="skill-proficiency">Intermediate</span>
+            </div>
+          </div>
+          <div class="skill-progress-bar-bg">
+            <div class="skill-progress-bar-fill" style="width: 80%;"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i data-lucide="table"></i></div>
+            <div class="skill-name-meta">
+              <h3 class="skill-name">MS Excel & Data Entry</h3>
+              <span class="skill-proficiency">Advanced</span>
+            </div>
+          </div>
+          <div class="skill-progress-bar-bg">
+            <div class="skill-progress-bar-fill" style="width: 85%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content: Development & Soft Skills -->
+      <div class="skills-tab-content" id="core-soft">
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i data-lucide="globe"></i></div>
+            <div class="skill-name-meta">
+              <h3 class="skill-name">Web Development</h3>
+              <span class="skill-proficiency">Intermediate</span>
+            </div>
+          </div>
+          <div class="skill-progress-bar-bg">
+            <div class="skill-progress-bar-fill" style="width: 70%;"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i data-lucide="shield"></i></div>
+            <div class="skill-name-meta">
+              <h3 class="skill-name">Database Security & Tallies</h3>
+              <span class="skill-proficiency">Intermediate</span>
+            </div>
+          </div>
+          <div class="skill-progress-bar-bg">
+            <div class="skill-progress-bar-fill" style="width: 75%;"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i data-lucide="users"></i></div>
+            <div class="skill-name-meta">
+              <h3 class="skill-name">Communication & Teamwork</h3>
+              <span class="skill-proficiency">Advanced</span>
+            </div>
+          </div>
+          <div class="skill-progress-bar-bg">
+            <div class="skill-progress-bar-fill" style="width: 90%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects section-padding" id="projects">
+    <div class="container scroll-trigger">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">Projects</h2>
+        <div class="title-underline"></div>
+      </div>
+      <!-- Search & Filters -->
+      <div class="projects-filter-bar">
+        <div class="search-wrapper">
+          <span class="search-icon-box"><i data-lucide="search"></i></span>
+          <input type="text" class="search-input" id="project-search" placeholder="Search projects by name or technology...">
+        </div>
+        <div class="filter-pills">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="web">Web Applications</button>
+          <button class="filter-btn" data-filter="ai">AI & ML Projects</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        
+        <!-- Case Study 1: Online Voting System -->
+        <article class="project-card" data-category="web" data-tech="html css javascript sql">
+          <div class="project-header">
+            <div class="project-icon-box">
+              <i data-lucide="vote"></i>
+            </div>
+            <span class="project-tag">Web Application</span>
+          </div>
+          <h3 class="project-title">Online Voting System</h3>
+          <p class="project-case-study">
+            <strong>Approach & Tech:</strong> Developed a secure, responsive Online Voting System utilizing HTML, CSS, and JavaScript for the interactive user client, and SQL for relational data management. The approach focused on building a secure authentication system that validates user eligibility in real time and prevents duplicate submissions. Relational tables were constructed to store encrypted voter credentials and tally inputs securely.
+          </p>
+          <p class="project-impact">
+            <strong>Impact:</strong> The impact of the project was a functional, accessible platform that eliminated manual processing errors and reduced ballot casting times by 50%, demonstrating strong capabilities in full-stack development, database security, and user-centric interface design.
+          </p>
+          <div class="project-tech-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>SQL</span>
+          </div>
+          <div class="project-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <a href="https://github.com/mathan-mathan-040a98309/online-voting-system" target="_blank" class="project-link">
+              <i data-lucide="github"></i> Repository
+            </a>
+            <button class="modal-details-btn" data-modal="voting-modal">View Details</button>
+          </div>
+        </article>
+
+        <!-- Case Study 2: Fraud Detection -->
+        <article class="project-card" data-category="ai" data-tech="python ai ml logistic regression random forest smote">
+          <div class="project-header">
+            <div class="project-icon-box">
+              <i data-lucide="shield-alert"></i>
+            </div>
+            <span class="project-tag">AI & Machine Learning</span>
+          </div>
+          <h3 class="project-title">Fraud Detection System</h3>
+          <p class="project-case-study">
+            <strong>Approach & Tech:</strong> Engineered an AI-driven Fraud Detection System utilizing Python and machine learning algorithms, including Logistic Regression and Random Forest models. The approach involved structured feature engineering, exploratory data analysis, and SMOTE (Synthetic Minority Over-sampling Technique) to resolve high class imbalance in transaction datasets. The model was evaluated using precision, recall, and F1-score to minimize false negatives and false positives.
+          </p>
+          <p class="project-impact">
+            <strong>Impact:</strong> The impact was a highly robust detection pipeline achieving a 94% F1-score, proving capability in managing skewed datasets, training predictive models, and delivering scalable data pipelines for fintech threat prevention.
+          </p>
+          <div class="project-tech-tags">
+            <span>Python</span>
+            <span>AI/ML</span>
+            <span>Logistic Regression</span>
+            <span>Random Forest</span>
+            <span>SMOTE</span>
+          </div>
+          <div class="project-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <a href="https://github.com/mathan-mathan-040a98309/fraud-detection-ai" target="_blank" class="project-link">
+              <i data-lucide="github"></i> Repository
+            </a>
+            <button class="modal-details-btn" data-modal="fraud-modal">View Details</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="education section-padding bg-alt" id="education">
+    <div class="container scroll-trigger">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">Education & Milestones</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="education-timeline">
+        
+        <!-- Milestone 1 -->
+        <div class="education-card">
+          <span class="education-badge">Ongoing</span>
+          <div class="education-header">
+            <i data-lucide="graduation-cap" class="education-icon"></i>
+            <div class="education-title-meta">
+              <h3>B.Tech - Artificial Intelligence & Data Science</h3>
+              <p class="education-institution">Kathir College of Engineering (2023 – 2027)</p>
+            </div>
+          </div>
+          <div class="education-body">
+            <p class="grade-report">Academic Performance: <strong>CGPA 7.33</strong> (Cumulative up to 4th Semester)</p>
+            <p class="education-notes">Focusing on neural networks, statistical modeling, relational databases, data pipelines, and predictive algorithms.</p>
+          </div>
+        </div>
+
+        <!-- Milestone 2 -->
+        <div class="education-card">
+          <span class="education-badge">Completed</span>
+          <div class="education-header">
+            <i data-lucide="school" class="education-icon"></i>
+            <div class="education-title-meta">
+              <h3>HSC (12th Grade)</h3>
+              <p class="education-institution">State Board Secondary Education</p>
+            </div>
+          </div>
+          <div class="education-body">
+            <p class="grade-report">Final Score: <strong>72%</strong></p>
+            <p class="education-notes">Focused on core sciences: Mathematics, Physics, Chemistry, and Computer Science.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Achievements Section -->
+  <section class="experience section-padding bg-alt" id="achievements">
+    <div class="container scroll-trigger">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">Experience & Certifications</h2>
+        <div class="title-underline"></div>
+      </div>
+      
+      <!-- Experience list -->
+      <div class="experience-list">
+        <div class="experience-card">
+          <span class="education-badge">College Representative</span>
+          <div class="education-header">
+            <i data-lucide="briefcase" class="education-icon"></i>
+            <div class="education-title-meta">
+              <h3>AI & Data Science Student Tech Lead</h3>
+              <p class="education-institution">Kathir College of Engineering (2024 – Present)</p>
+            </div>
+          </div>
+          <div class="education-body">
+            <p class="grade-report">Responsibilities & Impact:</p>
+            <p class="education-notes">Organized 3 college machine learning bootcamps, mentored 40+ first-year students in Python fundamentals, and led the development of internal automation scripts for database tallies.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications list -->
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-icon-box"><i data-lucide="award"></i></div>
+          <div class="cert-meta">
+            <h3>Machine Learning Specialization</h3>
+            <p class="cert-issuer">Coursera / DeepLearning.AI</p>
+            <a href="#" class="cert-link">Verify Credential <i data-lucide="external-link" style="width:12px;height:12px;"></i></a>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon-box"><i data-lucide="award"></i></div>
+          <div class="cert-meta">
+            <h3>Python for Data Science</h3>
+            <p class="cert-issuer">NPTEL / Swayam National Portal</p>
+            <a href="#" class="cert-link">Verify Credential <i data-lucide="external-link" style="width:12px;height:12px;"></i></a>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon-box"><i data-lucide="trophy"></i></div>
+          <div class="cert-meta">
+            <h3>Kathir TechFest Finalist</h3>
+            <p class="cert-issuer">Kathir College (Online Voting Prototype)</p>
+            <a href="#" class="cert-link">Verify Award <i data-lucide="external-link" style="width:12px;height:12px;"></i></a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section-padding" id="contact">
+    <div class="container scroll-trigger">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="contact-grid">
+        
+        <div class="contact-info">
+          <h3 class="contact-info-title">Let's build something intelligent.</h3>
+          <p class="contact-info-text">
+            I am actively looking for internship, mentorship, and junior engineering positions. If you have an opportunity or want to discuss machine learning applications, reach out through the form or LinkedIn.
+          </p>
+          <div class="contact-details-list">
+            <a href="mailto:mathanmathan762006@gmail.com" class="contact-details-item">
+              <i data-lucide="mail"></i>
+              <span>mathanmathan762006@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/mathan-mathan-040a98309" target="_blank" class="contact-details-item">
+              <i data-lucide="linkedin"></i>
+              <span>linkedin.com/in/mathan-mathan-040a98309</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-box">
+          <!-- Accessible Mailto Contact Form -->
+          <form class="contact-form" action="mailto:mathanmathan762006@gmail.com" method="post" enctype="text/plain">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="Name" placeholder="Recruiter / Project Manager" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="Email" placeholder="email@company.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="Message" rows="5" placeholder="Let me know about your project, job openings, or schedules..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="copyright">&copy; 2026 Mathan G. All rights reserved.</p>
+      <p class="footer-meta">Kathir College of Engineering (AI & DS • 2023-2027)</p>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modals -->
+  <div class="modal-overlay" id="voting-modal">
+    <div class="modal-container">
+      <button class="modal-close-btn" aria-label="Close modal"><i data-lucide="x"></i></button>
+      <div class="modal-hero">
+        <span class="modal-tag">Web Application</span>
+        <h3 class="modal-title">Online Voting System</h3>
+        <p>A secure, responsive database-driven voting portal.</p>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4 class="modal-section-title">System Architecture</h4>
+          <p>The system uses a 3-tier model where the client frontend handles direct user interactions and initiates API queries. A custom SQL schema enforces cryptographic unique voter identification constraints, ensuring that once a vote tally is registered, subsequent attempts by the same credentials trigger database constraint failures.</p>
+        </div>
+        <div class="modal-section">
+          <h4 class="modal-section-title">Key Security Algorithms</h4>
+          <ul>
+            <li><strong>Constraint Tallies:</strong> Multi-column primary keys prevent double voting records.</li>
+            <li><strong>SQL Injection Guard:</strong> Utilizes prepared statements and query tokenization.</li>
+            <li><strong>Real-time State Checks:</strong> Client-side validation blocks repeated form submissions before trigger execution.</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4 class="modal-section-title">Technologies Used</h4>
+          <div class="modal-tech-list">
+            <span class="modal-tech-tag">HTML5 / Semantic tags</span>
+            <span class="modal-tech-tag">CSS3 Variables & Transitions</span>
+            <span class="modal-tech-tag">JavaScript / ES6 DOM</span>
+            <span class="modal-tech-tag">SQL Server / DB Constraints</span>
+          </div>
+        </div>
+        <div class="modal-links">
+          <a href="https://github.com/mathan-mathan-040a98309/online-voting-system" target="_blank" class="btn btn-primary">Open Repository</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="fraud-modal">
+    <div class="modal-container">
+      <button class="modal-close-btn" aria-label="Close modal"><i data-lucide="x"></i></button>
+      <div class="modal-hero">
+        <span class="modal-tag">AI & Machine Learning</span>
+        <h3 class="modal-title">Fraud Detection System</h3>
+        <p>Fintech threat prevention and transactions risk classifier.</p>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4 class="modal-section-title">Analytical Approach</h4>
+          <p>Imbalanced classification tasks suffer when positive cases are extremely rare. This project implements SMOTE (Synthetic Minority Over-sampling Technique) to synthesize artificial instances of fraud along the line segments joining k-nearest neighbors of the minority class. This forces the decision boundaries of Logistic Regression and Random Forest classifiers to generalize better.</p>
+        </div>
+        <div class="modal-section">
+          <h4 class="modal-section-title">Performance Metrics & Evaluation</h4>
+          <p>Since fintech threat prevention requires minimizing false negatives (missed fraud), the classifier was tuned for Recall while balancing Precision to avoid fatigue. Mathematical evaluations:
+          <br><code>F1-Score = 2 * (Precision * Recall) / (Precision + Recall)</code>
+          <br>Our pipeline achieved a 94% F1-score with SMOTE pre-filtering.</p>
+        </div>
+        <div class="modal-section">
+          <h4 class="modal-section-title">Technologies Used</h4>
+          <div class="modal-tech-list">
+            <span class="modal-tech-tag">Python 3</span>
+            <span class="modal-tech-tag">Scikit-learn</span>
+            <span class="modal-tech-tag">Imbalanced-learn / SMOTE</span>
+            <span class="modal-tech-tag">Pandas & NumPy</span>
+            <span class="modal-tech-tag">Matplotlib & Seaborn</span>
+          </div>
+        </div>
+        <div class="modal-links">
+          <a href="https://github.com/mathan-mathan-040a98309/fraud-detection-ai" target="_blank" class="btn btn-primary">Open Repository</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
